@@ -1,0 +1,23 @@
+{
+  "validUser": {
+    "email": "jalgandhi474@gmail.com",
+    "password": "Jal@1234",
+    "displayName": "Jal"
+  },
+  "invalidUser": {
+    "email": "test7gmail.com",
+    "password": "123"
+  },
+  "emptyUser": {
+    "email": "",
+    "password": ""
+  },
+  "productsToSearch": [
+    {"name": "wireless headphones", "quantity": 1},
+    {"name": "laptop", "quantity": 1},
+    {"name": "smartwatch", "quantity": 1},
+    {"name": "gaming mouse", "quantity": 2},
+    {"name": "gaming keyboard", "quantity": 3}
+  ]
+  }
+
